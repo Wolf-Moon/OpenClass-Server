@@ -4,7 +4,7 @@
 
 ## 下载 Windows 64 位单文件版
 
-[国内下载 EXE（CNB）](https://cnb.cool/Haigetsuwang/OpenClass-Server/-/releases/download/v0.9.0-dev.3/OpenClass-Server-0.9.0-dev.3-win-x64.exe) · [GitHub 下载 EXE](https://github.com/Wolf-Moon/OpenClass-Server/releases/download/v0.9.0-dev.3/OpenClass-Server-0.9.0-dev.3-win-x64.exe)
+[国内下载 EXE（CNB）](https://cnb.cool/Haigetsuwang/OpenClass-Studio/-/releases/download/v0.9.0-dev.3/OpenClass-Server-0.9.0-dev.3-win-x64.exe) · [GitHub 下载 EXE](https://github.com/Wolf-Moon/OpenClass-Server/releases/download/v0.9.0-dev.3/OpenClass-Server-0.9.0-dev.3-win-x64.exe)
 
 首次公开预览版 **0.9.0-dev.3**，配套 [OpenClass Studio](https://github.com/Wolf-Moon/OpenClass-Studio) 同版本。只下载以 `.exe` 结尾的文件即可，源码包、校验文件和模型配置示例都不是运行必需品。若使用课件文件夹导出，请把配套素材文件夹一起带走。
 
@@ -45,6 +45,6 @@ npm run package:win
 
 ## 反馈与许可
 
-通过 [CNB ISSUE](https://cnb.cool/Haigetsuwang/OpenClass-Server/-/issues) 或 [GitHub Issues](https://github.com/Wolf-Moon/OpenClass-Server/issues) 反馈版本、操作步骤和现象。请隐去学生信息、连接码、管理地址和模型密钥。暂不接收代码合并请求。
+通过 [CNB Studio 问题反馈](https://cnb.cool/Haigetsuwang/OpenClass-Studio/-/issues) 或 [GitHub Issues](https://github.com/Wolf-Moon/OpenClass-Server/issues) 反馈版本、操作步骤和现象。请隐去学生信息、连接码、管理地址和模型密钥。暂不接收代码合并请求。
 
 © 2026 Tuckson_Moon。非商业教学和个人非商业使用免费，允许保留署名、许可及修改说明后非商业修改与分享，暂不开放商业授权。详见 [许可全文](LICENSE.md)。Node.js、二维码生成库及其他第三方依赖按各自许可提供。启动后可在本机 `%LOCALAPPDATA%\OCServer` 对应版本目录查看 `licenses`、`electron/vendor` 与 `node_modules` 内的第三方声明。
