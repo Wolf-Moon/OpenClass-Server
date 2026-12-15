@@ -1,0 +1,14 @@
+node_modules/
+dist-io/
+outputs/
+.env*
+!.env.example
+*.exe
+*.log
+*.pem
+*.crt
+*.cer
+*.key
+*.pfx
+*.p12
+*.local
